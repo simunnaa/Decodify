@@ -17,3 +17,6 @@ blob-report/
 coverage/
 
 .decodify-deaths.json*
+.env
+.env.local
+.env.*.local
